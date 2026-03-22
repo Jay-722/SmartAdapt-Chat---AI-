@@ -367,41 +367,6 @@ Mock 模式會返回預設的模擬回應，不消耗 API 額度。
 
 ---
 
-## 👥 團隊成員
-
-| 成員 | 角色 | 負責模組 |
-|------|------|----------|
-| 周恩傑 | Project Manager | AI 客服參數調整模組 |
-| 曹斯涵 | 後端開發 | 企業端後台管理系統 |
-| 呂學宇 | 後端開發 | 客服回應生成與模型引擎 |
-| 劉浩倫 | 後端開發 | 反饋收集與評分機制 |
-| 孔德瑋 | DevOps | 部署模組 & 資安規劃 |
-| 劉鎮維 | 前端開發 / QA | 前端 UI/UX 設計 |
-
----
-
-## 📦 繳交/部署注意事項
-
-### 應繳交的檔案
-- `main.py` - 後端主程式
-- `persona-simulator-fe/` - 前端程式碼（整個資料夾）
-- `pyproject.toml` - Python 依賴配置
-- `.env.example` - 環境變數範例
-- `README.md` - 本文件
-
-### 不應繳交的檔案
-- `.venv/` - Python 虛擬環境
-- `node_modules/` - npm 套件
-- `.env` - 包含 API Key，不要外洩
-- `.git/` - 版本控制資料夾
-
-### 打包指令
-
-```bash
-zip -r WebFinal.zip . -x ".venv/*" -x "node_modules/*" -x ".git/*" -x ".env" -x "backups/*" -x "*.log"
-```
-
----
 
 ## 📄 授權
 
